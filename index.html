@@ -1,0 +1,364 @@
+<!DOCTYPE html>
+
+<html class="scroll-smooth" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Spiked | Feel the Squeeze</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@700;800&amp;family=Be+Vietnam+Pro:wght@400;500;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "on-primary-fixed-variant": "#512800",
+                    "on-background": "#452800",
+                    "secondary-container": "#ffc78a",
+                    "surface-variant": "#ffd6ab",
+                    "on-primary-fixed": "#180800",
+                    "primary-fixed": "#fd8b00",
+                    "on-tertiary-container": "#3a5f00",
+                    "tertiary-fixed": "#b1fe4d",
+                    "error-dim": "#b92902",
+                    "on-tertiary-fixed-variant": "#416a00",
+                    "tertiary": "#3f6600",
+                    "on-primary-container": "#442100",
+                    "secondary": "#835000",
+                    "error-container": "#f95630",
+                    "error": "#b02500",
+                    "primary-container": "#fd8b00",
+                    "on-secondary-container": "#683e00",
+                    "tertiary-fixed-dim": "#a4ef3f",
+                    "on-tertiary-fixed": "#2d4b00",
+                    "primary-fixed-dim": "#ea8000",
+                    "surface-tint": "#8c4a00",
+                    "on-secondary-fixed-variant": "#744600",
+                    "surface-container": "#ffe4c9",
+                    "outline-variant": "#d4a46f",
+                    "surface-container-low": "#ffeedf",
+                    "on-error": "#ffefec",
+                    "surface": "#fff5ed",
+                    "on-surface": "#452800",
+                    "on-secondary-fixed": "#4d2d00",
+                    "surface-dim": "#ffcb93",
+                    "surface-bright": "#fff5ed",
+                    "inverse-surface": "#190b00",
+                    "on-tertiary": "#daffa9",
+                    "primary-dim": "#7b4000",
+                    "surface-container-lowest": "#ffffff",
+                    "on-primary": "#fff0e7",
+                    "primary": "#8c4a00",
+                    "tertiary-container": "#b1fe4d",
+                    "secondary-fixed": "#ffc78a",
+                    "inverse-on-surface": "#c29461",
+                    "on-error-container": "#520c00",
+                    "outline": "#986f3f",
+                    "tertiary-dim": "#365900",
+                    "on-surface-variant": "#7a5426",
+                    "secondary-fixed-dim": "#ffb55c",
+                    "inverse-primary": "#fd8b00",
+                    "on-secondary": "#fff0e4",
+                    "background": "#fff5ed",
+                    "surface-container-high": "#ffddba",
+                    "surface-container-highest": "#ffd6ab",
+                    "secondary-dim": "#734500"
+            },
+            "darkMode": {
+              "surface": "#0f1419",
+              "surface-variant": "#3a3a3a",
+              "background": "#0a0e14",
+              "on-background": "#e8e1d6",
+              "on-surface": "#e8e1d6",
+              "on-surface-variant": "#c9bfb0",
+              "surface-container-lowest": "#050809",
+              "surface-container-low": "#1a1f26",
+              "surface-container": "#232a33",
+              "surface-container-high": "#2c3340",
+              "surface-container-highest": "#37424e",
+              "primary": "#ffa726",
+              "on-primary": "#261100",
+              "primary-container": "#8c4a00",
+              "on-primary-container": "#ffe8cc",
+              "secondary-container": "#744500",
+              "on-secondary-container": "#ffd4a3",
+              "tertiary-container": "#5a8000",
+              "on-tertiary-container": "#d4ff7a",
+              "error": "#ff6d5c",
+              "on-error": "#4d0000",
+              "error-container": "#b92500",
+              "on-error-container": "#ffdfcf",
+              "outline": "#9b8f80",
+              "outline-variant": "#5a5047"
+            },
+            "borderRadius": {
+                    "DEFAULT": "1rem",
+                    "lg": "2rem",
+                    "xl": "3rem",
+                    "full": "9999px"
+            },
+            "fontFamily": {
+                    "headline": ["Plus Jakarta Sans"],
+                    "body": ["Be Vietnam Pro"],
+                    "label": ["Be Vietnam Pro"]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .spilled-imagery {
+            filter: drop-shadow(0 20px 30px rgba(69,40,0,0.15));
+        }
+    </style>
+</head>
+<body class="bg-surface dark:bg-[#0a0e14] font-body text-on-background dark:text-[#e8e1d6] selection:bg-primary-container dark:selection:bg-[#ffa726] selection:text-on-primary-container dark:selection:text-[#261100]">
+<script>
+  function toggleDarkMode() {
+    document.documentElement.classList.toggle('dark');
+    localStorage.setItem('darkMode', document.documentElement.classList.contains('dark'));
+  }
+
+  // Apply saved preference on page load
+  if (localStorage.getItem('darkMode') === 'true') {
+    document.documentElement.classList.add('dark');
+  }
+</script>
+<!-- TopNavBar -->
+<header class="sticky top-0 w-full z-50 bg-[#fff5ed]/80 dark:bg-[#0f1419]/80 backdrop-blur-md shadow-[0_20px_50px_rgba(69,40,0,0.06)] dark:shadow-[0_20px_50px_rgba(0,0,0,0.4)] bg-gradient-to-b from-[#fff5ed] dark:from-[#1a1f26] to-transparent">
+<div class="flex justify-between items-center px-8 py-6 max-w-screen-2xl mx-auto">
+<div class="text-3xl font-black text-[#452800] dark:text-[#e8e1d6] tracking-tighter font-['Plus_Jakarta_Sans']">Spiked</div>
+<nav class="hidden md:flex items-center gap-10 font-['Plus_Jakarta_Sans'] font-bold tracking-tight">
+<a class="text-[#8c4a00] dark:text-[#ffa726] border-b-2 border-[#fd8b00] pb-1 hover:scale-105 transition-transform duration-300 ease-out" href="/">Home</a>
+<a class="text-[#452800]/60 dark:text-[#e8e1d6]/60 hover:text-[#8c4a00] dark:hover:text-[#ffa726] hover:scale-105 transition-transform duration-300 ease-out" href="/catalog/">Catalog</a>
+<a class="text-[#452800]/60 dark:text-[#e8e1d6]/60 hover:text-[#8c4a00] dark:hover:text-[#ffa726] hover:scale-105 transition-transform duration-300 ease-out" href="/about/">About</a>
+</nav>
+<div class="flex items-center gap-6">
+<button class="text-[#8c4a00] dark:text-[#ffa726] hover:scale-105 transition-transform duration-300 ease-out active:scale-95">
+<span class="material-symbols-outlined text-3xl">shopping_cart</span>
+</button>
+<button id="dark-mode-toggle" class="text-[#8c4a00] dark:text-[#ffa726] hover:scale-105 transition-transform duration-300 ease-out active:scale-95" onclick="toggleDarkMode()">
+<span class="material-symbols-outlined text-3xl">dark_mode</span>
+</button>
+<button class="md:hidden text-[#452800] dark:text-[#e8e1d6]">
+<span class="material-symbols-outlined text-3xl">menu</span>
+</button>
+</div>
+</div>
+</header>
+<main>
+<!-- Hero Section -->
+<section class="relative min-h-[921px] flex items-center overflow-hidden pt-12 bg-surface dark:bg-[#0a0e14]">
+<div class="max-w-screen-2xl mx-auto px-8 w-full grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+<div class="lg:col-span-6 z-10">
+<span class="inline-block text-on-tertiary-container dark:text-[#d4ff7a] bg-tertiary-container dark:bg-[#5a8000] px-4 py-1 rounded-full text-xs font-bold tracking-widest uppercase mb-6 font-label">The Cold Pressed Revolution</span>
+<h1 class="text-7xl md:text-9xl font-headline font-black tracking-tighter text-on-background dark:text-[#e8e1d6] leading-[0.85] mb-8">
+                        Feel the <br/><span class="text-primary dark:text-[#ffa726] italic">Squeeze.</span>
+</h1>
+<p class="text-xl md:text-2xl text-on-surface-variant dark:text-[#c9bfb0] max-w-lg mb-10 leading-relaxed font-body">
+                        Freshly spiked citrus blends that hit different. We don't do boring. We do electric energy in a bottle.
+                    </p>
+<div class="flex flex-col sm:flex-row gap-4">
+<a href="/catalog/" class="bg-gradient-to-br from-primary dark:from-[#ffa726] to-primary-container dark:to-[#ff8800] text-on-primary dark:text-[#261100] h-16 px-12 rounded-full font-bold text-lg hover:scale-[1.02] transition-all shadow-lg active:scale-95 flex items-center justify-center">
+                            Shop The Drop
+                        </a>
+<a href="/about/" class="bg-surface-container-highest dark:bg-[#37424e] text-on-surface dark:text-[#e8e1d6] h-16 px-12 rounded-full font-bold text-lg hover:bg-surface-bright dark:hover:bg-[#41505c] transition-all active:scale-95 flex items-center justify-center">
+                            Our Story
+                        </a>
+</div>
+</div>
+<div class="lg:col-span-6 relative flex justify-center items-center">
+<div class="absolute inset-0 bg-primary-container/20 dark:bg-[#ffa726]/10 rounded-full blur-[120px] -z-10"></div>
+<img alt="Feel the Squeeze Hero" class="w-full h-auto max-w-2xl spilled-imagery object-contain" data-alt="Ultra high-speed photography of a sleek glass bottle of orange juice being hit by a massive splash of vibrant liquid and ice cubes, hyper-realistic, warm studio lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAt6Iki5KsWJP4W9L1n1CUNs9Qd9BJ7XaWw1qmnHww0J0cFgI1IUJfIznIDhAMT2AiBbaylVMDQ7qjjUlFqj9KZD60GTRhC7Xceh3j-NpcrEoz0XYmr8UShco5VlnFacly8wgStYSt67MUxXpDEmz6FcVp4s8J-7ZQeZtYT8BcZlh_-J6VkQ2gL50n8moYALdf_A5ujdLvpndxSAg0GS0e2CfdEnL1PNEhsvbr4y4KO7Zlb5nFVRGXpbLv4Z4Uax-gdeZ3Qyr_4-FE"/>
+</div>
+</div>
+</section>
+<!-- Our Bestsellers -->
+<section class="py-32 bg-surface-container-low dark:bg-[#1a1f26] rounded-t-xl">
+<div class="max-w-screen-2xl mx-auto px-8">
+<div class="flex flex-col md:flex-row justify-between items-end mb-20 gap-6">
+<div>
+<h2 class="text-5xl font-headline font-extrabold tracking-tight text-on-background dark:text-[#e8e1d6]">Our Bestsellers</h2>
+<p class="text-on-surface-variant dark:text-[#c9bfb0] mt-4 text-lg">The flavors that won't stay on the shelf.</p>
+</div>
+<a class="group flex items-center gap-2 font-bold text-primary dark:text-[#ffa726] hover:text-primary-dim dark:hover:text-[#ffb84d] transition-colors" href="#">
+                        View all flavors 
+                        <span class="material-symbols-outlined group-hover:translate-x-2 transition-transform">arrow_forward</span>
+</a>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-12">
+<!-- Product Card 1 -->
+<div class="group relative bg-surface-container-highest dark:bg-[#37424e] p-10 rounded-xl transition-all duration-500 hover:-translate-y-4">
+<div class="relative h-96 mb-8 flex justify-center items-center">
+<div class="absolute w-48 h-48 bg-primary-container/30 dark:bg-[#ffa726]/20 rounded-full blur-3xl group-hover:bg-primary-container/50 dark:group-hover:bg-[#ffa726]/40 transition-colors"></div>
+<img alt="Blood Orange" class="relative z-10 h-full w-auto object-contain spilled-imagery" data-alt="Sleek glass bottle of blood orange juice on a minimalist pedestal, soft morning light, condensation on the glass" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAAEUzKgoVAYiaJaJmUX4WXjTHc_w2aYfpLQohLwfvnn8Z57GvZy5iaESkX6ksI6O3j1PO2RFt4NJ_AkJ1nq0tzfB9X9c6aHBXvurjhrDX9RUb7sm-hNiBxayiOJgyCMe86Rm0DSKmD3x9keCAxJQd5fv6TguBMHx1goLG6irDEyKXyiyAb8Kxf775-slh1EXMdM6C_aC8HJ53n5s94ApbzKiE8XNX0WnEFPfbUPRW03MOx6eFEaaT2Dpmt9Y0gZWQfXx5id-2sfT4"/>
+</div>
+<div class="flex justify-between items-start mb-4">
+<div>
+<h3 class="text-2xl font-headline font-bold text-on-background dark:text-[#e8e1d6]">Midnight Citrus</h3>
+<p class="text-on-surface-variant dark:text-[#c9bfb0] font-medium">Blood Orange &amp; Ginger</p>
+</div>
+<span class="text-2xl font-bold text-primary dark:text-[#ffa726]">$8.00</span>
+</div>
+<button class="w-full bg-surface-bright dark:bg-[#2c3340] border-2 border-primary/10 dark:border-[#ffa726]/20 text-on-background dark:text-[#e8e1d6] py-4 rounded-full font-bold hover:bg-primary dark:hover:bg-[#ffa726] hover:text-on-primary dark:hover:text-[#261100] hover:border-primary dark:hover:border-[#ffa726] transition-all">
+                            Add to Cart
+                        </button>
+</div>
+<!-- Product Card 2 -->
+<div class="group relative bg-surface-container-highest dark:bg-[#37424e] p-10 rounded-xl transition-all duration-500 hover:-translate-y-4">
+<div class="relative h-96 mb-8 flex justify-center items-center">
+<div class="absolute w-48 h-48 bg-tertiary-container/30 dark:bg-[#5a8000]/20 rounded-full blur-3xl group-hover:bg-tertiary-container/50 dark:group-hover:bg-[#5a8000]/40 transition-colors"></div>
+<img alt="Zest Lime" class="relative z-10 h-full w-auto object-contain spilled-imagery" data-alt="Vibrant green cold-pressed juice bottle with fresh lime and mint sprigs beside it, crisp lighting, dew drops" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDrEPZr45s5lPOJlVgwmH2Q_3PxWXD37KeFQP908YEHRVcSm8zFludZbOXVFhsMH0ftyGdFz-nnbdJZ82pGyUkVZbAGleXAQs-vJnd9C7Td1OUdrq3-RxFp7p20cwb8Jxuj8btXNxjq5F_brMB4PayuI1YRKHaYW4dQsdW9PXHQGvU0HErnkIyHtkITdHhSo749FHfdc7FTQJ-_mzLM2Ev-6-9q0z1pLEa3HA7IFQp2ncch2kEpj93jGXtP4UsxcReAB1m7rlkdfbM"/>
+</div>
+<div class="flex justify-between items-start mb-4">
+<div>
+<h3 class="text-2xl font-headline font-bold text-on-background dark:text-[#e8e1d6]">Electric Lime</h3>
+<p class="text-on-surface-variant dark:text-[#c9bfb0] font-medium">Lime, Mint &amp; Agave</p>
+</div>
+<span class="text-2xl font-bold text-primary dark:text-[#ffa726]">$8.00</span>
+</div>
+<button class="w-full bg-tertiary-container dark:bg-[#5a8000] text-on-tertiary-container dark:text-[#d4ff7a] py-4 rounded-full font-bold hover:scale-[1.02] dark:hover:bg-[#6d9800] transition-all">
+                            Add to Cart
+                        </button>
+</div>
+<!-- Product Card 3 -->
+<div class="group relative bg-surface-container-highest dark:bg-[#37424e] p-10 rounded-xl transition-all duration-500 hover:-translate-y-4">
+<div class="relative h-96 mb-8 flex justify-center items-center">
+<div class="absolute w-48 h-48 bg-secondary-container/30 dark:bg-[#744500]/30 rounded-full blur-3xl group-hover:bg-secondary-container/50 dark:group-hover:bg-[#744500]/50 transition-colors"></div>
+<img alt="Golden Orange" class="relative z-10 h-full w-auto object-contain spilled-imagery" data-alt="Fresh orange juice bottle surrounded by floating orange slices, high-speed photography style, bright and airy" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDKgbXn-DFHTnmngJeNFb83FkFQ4SzNv6Cffz26mTz8tubPe4i1JYp_io8www5qVEddBsmmMOtmQdGtrd1qfkPNuYEYpd9DWvjfIVrcXGwZ-FOjGybAehwxpWtbTaD5GpAYiIqfIU6yzXeK997UFKmKInJ2tOh2tXZHiipBlGJpURl2g2cHyeDZswXNRTOiGWTuCOf7h-H3Nz8Fsh_X-32HTilgzurHwtT_ox8mkq7aTTdpInw2zZWjEQJ8ultId8tpXov00ZEGXmk"/>
+</div>
+<div class="flex justify-between items-start mb-4">
+<div>
+<h3 class="text-2xl font-headline font-bold text-on-background dark:text-[#e8e1d6]">Sun Drenched</h3>
+<p class="text-on-surface-variant dark:text-[#c9bfb0] font-medium">Classic Orange &amp; Zest</p>
+</div>
+<span class="text-2xl font-bold text-primary dark:text-[#ffa726]">$8.00</span>
+</div>
+<button class="w-full bg-surface-bright dark:bg-[#2c3340] border-2 border-primary/10 dark:border-[#ffa726]/20 text-on-background dark:text-[#e8e1d6] py-4 rounded-full font-bold hover:bg-primary dark:hover:bg-[#ffa726] hover:text-on-primary dark:hover:text-[#261100] hover:border-primary dark:hover:border-[#ffa726] transition-all">
+                            Add to Cart
+                        </button>
+</div>
+</div>
+</div>
+</section>
+<!-- Why Spiked? -->
+<section class="py-32 overflow-hidden bg-surface dark:bg-[#0a0e14]">
+<div class="max-w-screen-2xl mx-auto px-8">
+<div class="grid grid-cols-1 lg:grid-cols-2 gap-24 items-center">
+<div class="grid grid-cols-2 gap-6 relative">
+<div class="space-y-6 pt-12">
+<div class="bg-surface-container-highest dark:bg-[#37424e] aspect-square rounded-xl overflow-hidden shadow-2xl dark:shadow-[0_25px_50px_rgba(0,0,0,0.5)]">
+<img alt="Fresh Pulp" class="w-full h-full object-cover" data-alt="Macro photo of fresh citrus pulp and juice droplets, high detail, vibrant orange color" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDfhRPmjHEkeJni8W_-zAJ1qsUJu3YUV3x7vSr4kWmeUwHHvCm0Ansf0KUAYcu66Jqc-89xXohbRM8b6VScLkC9qHQ2Ikww5XI1fCwqtluv3d61bFEvm0HlD3tdqOjCcnwVligdL4zU1IGBu2OnO5VJzw2g4BKXSwn77tR5PHU6YACO_K58rYoNMSorOMiRAV1z7asjeXB7-l4v4a1XiUM1W_UUrPJqz0lTIS2KISjNesmbV3zWhyHphZ-bKNLkBostaCOijvhiyQ8"/>
+</div>
+<div class="bg-primary-container dark:bg-[#8c4a00] p-8 rounded-xl h-48 flex items-end">
+<span class="text-on-primary-container dark:text-[#ffccaa] font-headline font-black text-4xl">100% RAW</span>
+</div>
+</div>
+<div class="space-y-6">
+<div class="bg-tertiary-container dark:bg-[#5a8000] aspect-[3/4] rounded-xl overflow-hidden shadow-2xl dark:shadow-[0_25px_50px_rgba(0,0,0,0.5)]">
+<img alt="Juicing Process" class="w-full h-full object-cover" data-alt="Artisanal glass bottles of juice being cold-pressed in a clean modern kitchen, bright natural light" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCYFRVaNU-FxClCdplbAsJp5naGmc2leKBIfxelt7uHqWkf0TTVlJMTyox4dJMECB32BqmF-7fYZSRANJxYpQDn2AIK4itE_DvZzK-yiFcs0oY8ciD7tS5M-_M6cwDaMklvZ2WFgWZUV32bZZw5Ku3qPM_WLg__x8--9piQPB73-rmLXEWUhjPD_j5eHL6F9DyNZtQGLkFjGym6ITtjYo_JUWjwmDsPqV_DCQ7h9F9lXT9N5Ha5KhaDCKZQ2qpyS0CTYVcr__Jwh9k"/>
+</div>
+<div class="bg-surface-container dark:bg-[#2c3340] p-8 rounded-xl h-64 flex flex-col justify-between">
+<span class="material-symbols-outlined text-primary dark:text-[#ffa726] text-5xl">eco</span>
+<p class="font-bold text-on-surface dark:text-[#e8e1d6] tracking-tight leading-tight text-xl">Carbon neutral bottling process from farm to fridge.</p>
+</div>
+</div>
+</div>
+<div>
+<h2 class="text-6xl font-headline font-black text-on-background dark:text-[#e8e1d6] mb-8 leading-tight">Zero Filler.<br/>Full Flavor.</h2>
+<div class="space-y-12">
+<div class="flex gap-6">
+<div class="flex-shrink-0 w-16 h-16 bg-surface-container-highest dark:bg-[#37424e] rounded-full flex items-center justify-center">
+<span class="material-symbols-outlined text-primary dark:text-[#ffa726] text-3xl">bolt</span>
+</div>
+<div>
+<h4 class="text-2xl font-bold text-on-background dark:text-[#e8e1d6] mb-2">High Pressure Processed</h4>
+<p class="text-on-surface-variant dark:text-[#c9bfb0] leading-relaxed">We use HPP to preserve nutrients and flavor without the heat damage of pasteurization. Freshness locked in.</p>
+</div>
+</div>
+<div class="flex gap-6">
+<div class="flex-shrink-0 w-16 h-16 bg-surface-container-highest dark:bg-[#37424e] rounded-full flex items-center justify-center">
+<span class="material-symbols-outlined text-primary dark:text-[#ffa726] text-3xl">nutrition</span>
+</div>
+<div>
+<h4 class="text-2xl font-bold text-on-background dark:text-[#e8e1d6] mb-2">Bio-Active Blends</h4>
+<p class="text-on-surface-variant dark:text-[#c9bfb0] leading-relaxed">Infused with adaptogens and zesty botanicals to give you a mental boost that traditional juices miss.</p>
+</div>
+</div>
+<div class="flex gap-6">
+<div class="flex-shrink-0 w-16 h-16 bg-surface-container-highest dark:bg-[#37424e] rounded-full flex items-center justify-center">
+<span class="material-symbols-outlined text-primary dark:text-[#ffa726] text-3xl">psychology</span>
+</div>
+<div>
+<h4 class="text-2xl font-bold text-on-background dark:text-[#e8e1d6] mb-2">The Hyper-Sensory Squeeze</h4>
+<p class="text-on-surface-variant dark:text-[#c9bfb0] leading-relaxed">Designed to stimulate your senses from the first crack of the lid to the very last drop.</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Instagram Gallery -->
+<section class="py-20 bg-on-background dark:bg-[#0f1419] text-surface dark:text-[#e8e1d6] rounded-[3rem]">
+<div class="max-w-screen-2xl mx-auto px-8">
+<div class="text-center mb-20">
+<h2 class="text-4xl md:text-5xl font-headline font-extrabold mb-4">Spiked in the Wild</h2>
+<p class="text-surface-variant text-lg">Reach us @24tryn on X to be featured.</p>
+</div>
+<div class="grid grid-cols-2 md:grid-cols-4 lg:grid-cols-5 gap-4">
+<div class="aspect-square rounded-lg overflow-hidden group">
+<img alt="Diverse woman enjoying juice at beach" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" data-alt="Beautiful woman in casual attire drinking refreshing juice on a scenic beach with ocean backdrop" src="https://images.unsplash.com/photo-1707569517904-92b134ff5f69?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMjA3fDB8MXxzZWFyY2h8M3x8b3JhbmdlJTIwanVpY2UlMjBmcmVzaHxlbnwwfHx8fDE3NzY2ODY2MDd8MA&ixlib=rb-4.1.0&q=80&w=1080"/>
+</div>
+<div class="aspect-square rounded-lg overflow-hidden group">
+<img alt="Fresh juice with citrus and ice" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" data-alt="Refreshing juice beverage with fresh orange slices and ice cubes on a clean surface, perfect summer drink" src="https://images.unsplash.com/photo-1613478223719-2ab802602423?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMjA3fDB8MXxzZWFyY2h8MTV8fG9yYW5nZSUyMGp1aWNlJTIwZnJlc2h8ZW58MHx8fHwxNzc2Njg2NjA3fDA&ixlib=rb-4.1.0&q=80&w=1080"/>
+</div>
+<div class="aspect-square rounded-lg overflow-hidden group md:hidden lg:block">
+<img alt="Diverse friends enjoying drinks" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" data-alt="Group of diverse friends laughing and enjoying beverages together in a sunlit outdoor park setting" src="https://images.unsplash.com/photo-1758275557233-773c6c03614e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixlib=rb-4.1.0&q=80&w=1080"/>
+</div>
+<div class="aspect-square rounded-lg overflow-hidden group">
+<img alt="Fresh juice bottle with condensation" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" data-alt="Close-up of a cold beverage bottle with morning condensation, city blur background, fresh morning vibe" src="https://images.unsplash.com/photo-1758275557354-00904e39c6da?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMjA3fDB8MXxzZWFyY2h8Mnx8ZGl2ZXJzZSUyMGdyb3VwJTIwZnJpZW5kcyUyMG91dGRvb3JzfGVufDB8fHx8MTc3NjY4NjYwN3ww&ixlib=rb-4.1.0&q=80&w=1080"/>
+</div>
+<div class="aspect-square rounded-lg overflow-hidden group">
+<img alt="Juice with healthy food" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" data-alt="Delicious health-focused meal with fresh juice bottle on elegant table, editorial food photography" src="https://images.unsplash.com/photo-1617218607489-4d28d612bd07?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMjA3fDB8MXxzZWFyY2h8MTR8fG9yYW5nZSUyMGp1aWNlJTIwZnJlc2h8ZW58MHx8fHwxNzc2Njg2NjA3fDA&ixlib=rb-4.1.0&q=80&w=1080"/>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-[#ffeedf] dark:bg-[#0f1419] w-full rounded-t-[3rem] mt-20">
+<div class="grid grid-cols-1 md:grid-cols-3 gap-12 px-12 py-20 max-w-screen-2xl mx-auto">
+<div>
+<div class="text-4xl font-black text-[#452800] dark:text-[#e8e1d6] mb-4 font-['Plus_Jakarta_Sans'] tracking-tighter">Spiked</div>
+<p class="text-[#452800]/80 dark:text-[#e8e1d6]/80 max-w-xs font-body">Experience the mub squeeze of 100% raw, cold-pressed citrus blends designed to ignite your tastebuds.</p>
+</div>
+<div class="grid grid-cols-2 gap-8 font-['Be_Vietnam_Pro'] text-sm uppercase tracking-widest">
+<div class="flex flex-col gap-4">
+<a class="text-[#452800]/80 dark:text-[#e8e1d6]/80 hover:text-[#fd8b00] dark:hover:text-[#ffa726] hover:translate-x-1 transition-all" href="/catalog/">Shop All</a>
+<a class="text-[#452800]/80 dark:text-[#e8e1d6]/80 hover:text-[#fd8b00] dark:hover:text-[#ffa726] hover:translate-x-1 transition-all" href="/about/">Our Story</a>
+<a class="text-[#452800]/80 dark:text-[#e8e1d6]/80 hover:text-[#fd8b00] dark:hover:text-[#ffa726] hover:translate-x-1 transition-all" href="/about/">Sustainability</a>
+</div>
+<div class="flex flex-col gap-4">
+<a class="text-[#452800]/80 dark:text-[#e8e1d6]/80 hover:text-[#fd8b00] dark:hover:text-[#ffa726] hover:translate-x-1 transition-all" href="#">Press</a>
+<a class="text-[#452800]/80 dark:text-[#e8e1d6]/80 hover:text-[#fd8b00] dark:hover:text-[#ffa726] hover:translate-x-1 transition-all" href="#">Instagram</a>
+<a class="text-[#452800]/80 dark:text-[#e8e1d6]/80 hover:text-[#fd8b00] dark:hover:text-[#ffa726] hover:translate-x-1 transition-all" href="#">TikTok</a>
+</div>
+</div>
+<div>
+<h4 class="font-bold mb-6 text-[#8c4a00] dark:text-[#ffa726] uppercase tracking-widest text-sm">Join the squeeze</h4>
+<div class="relative">
+<input class="w-full bg-surface-container-highest dark:bg-[#37424e] border-none rounded-xl py-4 px-6 focus:ring-2 focus:ring-primary/20 dark:focus:ring-[#ffa726]/30 text-on-background dark:text-[#e8e1d6] placeholder:text-on-surface-variant dark:placeholder:text-[#c9bfb0]/40" placeholder="Email Address" type="email"/>
+<button class="absolute right-2 top-2 bottom-2 bg-primary dark:bg-[#ffa726] text-on-primary dark:text-[#261100] px-6 rounded-lg font-bold hover:bg-primary-dim dark:hover:bg-[#ffb84d] transition-colors">Go</button>
+</div>
+</div>
+</div>
+<div class="px-12 pb-12 text-center text-xs font-label uppercase tracking-widest text-[#452800]/40 dark:text-[#e8e1d6]/40">
+            © 2026 Spiked. The Mub Squeeze. All Rights Reserved.
+        </div>
+</footer>
+</body></html>
